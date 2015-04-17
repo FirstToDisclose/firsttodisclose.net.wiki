@@ -1,0 +1,5 @@
+- Tooling (25%) Is this something that puts news tools in the hands of Firms, Attorneys, and the industry in general?
+- Usability (20%) Is the hack usable in its current state? Is the user experience smooth?
+- Value (20%) Does it fulfill a real need people have?
+- Lifespan (20%) Is the hack something that people could continue to work on?
+- Novelty (15%) Does it do something entirely novel, or at least take a fresh approach to an old problem?
